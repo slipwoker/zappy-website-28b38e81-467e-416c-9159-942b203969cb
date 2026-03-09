@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+חנות צעצועים ייחודית לבנות עם מגוון עצום של משחקים, בובות וצעצועים מעוצבים במיוחד עבורן. גלי את העולם הקסום שלנו והפתיעי את הילדה שלך!
+
+### אודות
+https://example.com/about
+למעלה משנים אנחנו מתמחים בצעצועים ומשחקים שמדברים ישירות ללב של בנות. הכירו את הצוות המסור שלנו ואת החזון שמניע אותנו כל יום.
+
+### קטגוריות משחק
+https://example.com/categories
+גלי את כל קטגוריות המשחק שלנו: בובות, יצירה, משחקי חשיבה, אביזרי אופנה ועוד. כל מה שבת צריכה כדי לשחק, ליצור ולהתפתח בדרכה המיוחדת.
+
+### צור קשר
+https://example.com/contact
+יש לך שאלה? צריכה עזרה בבחירת המתנה? הצוות שלנו כאן בשבילך! פרטי התקשרות, שעות פתיחה ומיקום החנות - כל מה שצריך כדי להגיע אלינו.
+
+### Products
+https://example.com/products
+המוצרים שלנו - שקל סקוושי
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - שקל סקוושי
+
+### Category
+https://example.com/category/:slug
+מוצרים - שקל סקוושי
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
